@@ -1,0 +1,149 @@
+body {
+  background-color: #f3f4f6;
+  font-family: Arial, sans-serif;
+}
+
+app-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #1d4ed8;
+}
+
+.post-card {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 15px;
+  padding: 15px;
+}
+
+.post-card h3 {
+  margin: 0 0 10px;
+  color: #333;
+}
+
+.post-card p {
+  margin: 0;
+  color: #555;
+}
+
+.post-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.post-form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.post-form button {
+  padding: 10px 20px;
+  background-color: #1d4ed8;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.post-form button:hover {
+  background-color: #1e40af;
+}
+
+.auth-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.auth-container input {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+}
+
+.auth-container button {
+  padding: 12px;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.toggle-btn {
+  background-color: #f3f4f6;
+  color: #1d4ed8;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.toggle-btn:hover {
+  background-color: #e0e7ff !important;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.logout-btn {
+  background-color: #ef4444;
+  color: #ffffff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.post-header h3 {
+  margin: 0;
+}
+
+.delete-btn {
+  background-color: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #ef4444;
+}
+
+.delete-btn:hover {
+  opacity: 0.7;
+}  
