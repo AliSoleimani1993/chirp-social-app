@@ -15,7 +15,7 @@ function App() {
 
   //fetch posts
   useEffect(() => {
-    fetch('http://localhost:3000/feed')
+    fetch('https://chirp-backend-umv0.onrender.com/feed')
       .then((response) => response.json())
       .then((data) => {
         if (data && Array.isArray(data.posts)) {
@@ -33,7 +33,7 @@ function App() {
 
   const handleRegister = async (e) => {
     e.preventDefault();
-    const response = await fetch('http://localhost:3000/register', {
+    const response = await fetch('https://chirp-backend-umv0.onrender.com/register', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ username, password }),
@@ -49,7 +49,7 @@ function App() {
 
   const handleLogin = async (e) => {
     e.preventDefault();
-    const response = await fetch('http://localhost:3000/login', {
+    const response = await fetch('https://chirp-backend-umv0.onrender.com/login', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ username, password }),
@@ -72,7 +72,7 @@ function App() {
 
   const handelSubmit = (e) => {
     e.preventDefault();
-    fetch('http://localhost:3000/posts', {
+    fetch('https://chirp-backend-umv0.onrender.com/posts', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -104,7 +104,7 @@ function App() {
       //ask for confirmation before deleting
       if (!window.confirm('Are you sure you want to delete this post?')) return;
         try {
-          const response = await fetch(`http://localhost:3000/posts/${postId}`, {
+          const response = await fetch(`https://chirp-backend-umv0.onrender.com/posts/${postId}`, {
             method: 'DELETE',
             headers: {
               'Authorization': `Bearer ${token}`
